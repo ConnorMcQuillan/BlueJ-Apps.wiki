@@ -4,7 +4,7 @@
 ## Course: {BSc Hons Computing}
 I am interested in computing as I have other hobbies in the core sciences and engineering. Using computers helps me to keep everything organised and automate some tasks. I decided to enroll for a university course in computing to learn more about programming in particular but I look forward to learning more about other aspects of computing.
 ## CO452 Lesson : {Fri 10:00 Andrew}
-1. [App21-01-Enrollments]()   
+1. [App21-01-Enrollments](https://github.com/ConnorMcQuillan/BlueJ-Apps/wiki/App-01-Enrolments)   
 2. [App21-02-Grades]()   
 3. [App21-03-Products]()
 4. [App21-04-Stock]()
